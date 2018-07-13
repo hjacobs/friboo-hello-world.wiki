@@ -1,0 +1,1 @@
+https://github.com/hjacobs/friboo-hello-world.wiki.git
